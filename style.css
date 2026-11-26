@@ -1,0 +1,31 @@
+h1{
+    color: rgb(8, 235, 19);
+    display: inline;
+    margin: 0 0 0 15px;
+   
+}
+
+body{
+    background-image: url("navy\ aesthetic\ __\ dark\ blue\ __\ navy\ nights.jpg"); /*imagem de fundo do site*/
+    /*background-color: rgb(183, 230, 214);*/
+    text-align: center;
+    background-color: rgb(77, 190, 156);
+}
+ h2 img {
+    width: 300px;
+ }
+nav li {
+    display: inline;
+    margin: 0 0 0 15px;
+}
+h3{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    font-style: oblique;
+    color: rgb(42, 100, 67);
+}
+main h2{
+    width: 150px;
+}
+

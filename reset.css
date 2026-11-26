@@ -1,0 +1,11 @@
+body{
+    background-image: url("navy\ aesthetic\ __\ dark\ blue\ __\ navy\ nights.jpg"); /*imagem de fundo do site*/
+    /*background-color: rgb(183, 230, 214);*/
+    text-align: center;
+    background-color: rgb(77, 190, 156);
+}
+
+nav li {
+    display: inline;
+    margin: 0 0 0 15px;
+}
